@@ -11,7 +11,7 @@
 > focus      malware development, reverse engineering,
              binary analysis, red team tooling,
              game client internals, automation and AI agents.
-> building   Secret...  [###-------] 27%
+> building   Secret...  [#####-----] 48%
 > status     most work stays private. some of it ends up here.
 ```
 
